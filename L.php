@@ -1,7 +1,8 @@
 <?php
-$students = array("Alice", "Bob", "Charlie", "David", "Eve");
+$students = array("hello", "hi", "Shyam", "Good", "Ram");
 
 foreach ($students as $name) {
     echo $name . "<br>";
 }
 ?>
+
